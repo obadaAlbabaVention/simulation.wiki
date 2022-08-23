@@ -1,7 +1,7 @@
 ## Install Ubuntu
 [How to Install Ubuntu Alongside With Windows in Dual-Boot](https://www.tecmint.com/install-ubuntu-alongside-with-windows-dual-boot/) 
 
-## Setup for Robotics team Dev environment
+## Setup for Simulation
 
 Note: The following steps assume you are using a linux distro. For Windows users, install a Linux distribution from the Microsoft Store to run the commands in the linux terminal for the following steps. The steps also assume that you have git installed.
 
