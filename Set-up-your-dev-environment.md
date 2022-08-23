@@ -97,8 +97,12 @@ Ask a colleague for the PAT (personal access token). Copy the PAT inside your `T
 
 #### Launch MachineBuilder
     1. Start the rails server: 
-`cd vention/vention_rails_docker/`
-`vention_rails$ ./docker/run.sh start_run_with_host_assembler <path to assembler/client/dist>`
+```
+cd vention/vention_rails_docker/
+```
+```
+vention_rails$ ./docker/run.sh start_run_with_host_assembler <path to assembler/client/dist>
+```
     1. (If using MotionEditor)
         - (If using multiple instances) `docker-multi-instance-run-server$ npm start`
         - (If using a single instance) `docker run -ti -p 9091:9091 melodic-image zsh`
