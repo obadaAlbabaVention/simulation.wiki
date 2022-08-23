@@ -99,17 +99,21 @@ Ask a colleague for the PAT (personal access token). Copy the PAT inside your `T
 1. Start the rails server: 
 ```
 cd vention/vention_rails_docker/
-vention_rails$ ./docker/run.sh start_run_with_host_assembler <path to assembler/client/dist>
+./docker/run.sh start_run_with_host_assembler <path to assembler/client/dist>
 ```
-    1. (If using MotionEditor)
-        - (If using multiple instances) `docker-multi-instance-run-server$ npm start`
-        - (If using a single instance) `docker run -ti -p 9091:9091 melodic-image zsh`
-           - once inside the container, `bash ./launch_sim.sh`
-    1. (If updating the assembler code and want to see the updated app in the browser): `vention_assembler$ npm run dev`
-    1. In a web browser, nagivate to `localhost:3000`
-    1. Sign in with
-        - username: `qatester@vention.cc`
-        - password: `password`
+1. Run the assembler code to see the updated app in the browser: 
+```
+cd vention/vention_assembler/client/
+npm run dev
+```
+1. (If using MotionEditor)
+    - (If using multiple instances) `docker-multi-instance-run-server$ npm start`
+    - (If using a single instance) `docker run -ti -p 9091:9091 melodic-image zsh`
+    - once inside the container, `bash ./launch_sim.sh`
+1. In a web browser, nagivate to `localhost:3000`
+1. Sign in with
+    - username: `qatester@vention.cc`
+    - password: `password`
 
 #### Finishing up configuring MachineBuilder
 
