@@ -71,7 +71,7 @@ Ask a colleague for the PAT (personal access token). Copy the PAT inside your `T
    
    You should run this command every day to ensure that you are keeping your database migrated. If you go too long without doing this, your database may break and you will need to re-install the rails server again which will cause you to lose your data.
 
-#### Set up vention_ros
+#### Set up vention_ros (Optional)
 1. Clone `vention_ros` into your work folder
    ```
    cd ~/vention && git clone git@github.com:VentionCo/vention_ros.git
@@ -95,8 +95,10 @@ Ask a colleague for the PAT (personal access token). Copy the PAT inside your `T
         docker-multi-instance-run-server$ git clone https://github.com/VentionCo/docker-multi-instance-run-server && cd docker-multi-instance-run-server && npm i && npm start
         ```
 
-6. Launch MachineBuilder
-    1. Start the rails server: `vention_rails$ ./docker/run.sh start_run_with_host_assembler <path to assembler/client/dist>`
+#### Launch MachineBuilder
+    1. Start the rails server: 
+`cd vention/vention_rails_docker/`
+`vention_rails$ ./docker/run.sh start_run_with_host_assembler <path to assembler/client/dist>`
     1. (If using MotionEditor)
         - (If using multiple instances) `docker-multi-instance-run-server$ npm start`
         - (If using a single instance) `docker run -ti -p 9091:9091 melodic-image zsh`
