@@ -120,12 +120,6 @@ npm run dev
 1. navigate to http://localhost:3000/site_configs
 2. in the value of the PART_DRAWINGS key, paste the content of https://github.com/VentionCo/vention_ros/wiki/Configurations
 
-#### Using local instance of ROS
-If you want to use local instances of the ros docker instead of the one on the cloud you need to have a `.env` file in `vention_assembler/client` with the line
-```
-VENTION_ROS_ENV=development
-```
-
 #### Using local instance of mm-execution-engine
 If you want to use the local instance of the `mm-execution-engine` you need to have a `.env` file in `vention_assembler/client` with the line
 ```
@@ -141,6 +135,12 @@ and run the following commands in a terminal window from the `mm-execution-engin
 cd ~/vention/mm-execution-engine
 npm i
 npm run simulate-cad
+```
+
+#### Using local instance of ROS
+If you want to use local instances of the ros docker instead of the one on the cloud you need to have a `.env` file in `vention_assembler/client` with the line
+```
+VENTION_ROS_ENV=development
 ```
 
 ## Deployment
