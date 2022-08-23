@@ -120,7 +120,7 @@ npm run dev
 1. navigate to http://localhost:3000/site_configs
 2. in the value of the PART_DRAWINGS key, paste the content of https://github.com/VentionCo/vention_ros/wiki/Configurations
 
-#### Using local instance of mm-execution-engine
+#### Using local instance of mm-execution-engine (if you need to make changes to mm-execution-engine or run a different branch)
 If you want to use the local instance of the `mm-execution-engine` you need to have a `.env` file in `vention_assembler/client` with the line
 ```
 EXECUTION_ENGINE_HOST=http://localhost:3100
@@ -137,13 +137,13 @@ npm i
 npm run simulate-cad
 ```
 
-#### Using local instance of ROS
+#### Using local instance of ROS (optional)
 If you want to use local instances of the ros docker instead of the one on the cloud you need to have a `.env` file in `vention_assembler/client` with the line
 ```
 VENTION_ROS_ENV=development
 ```
 
-## Deployment
+## Deployment (optional)
 
 ### docker-multi-instance-run-server
 Currently runs on a AWS EC2 instance used for the assembly instructions
@@ -151,7 +151,7 @@ Currently runs on a AWS EC2 instance used for the assembly instructions
 pm2 start npm --name "ros-docker-multi-instance-run-server" -- start
 ```
 
-## Details
+## Details (optional)
 
 - ROS server that serves the following client (through a [rosbridge](http://wiki.ros.org/rosbridge_suite) server):
   - [robot-motion-simulation-apis](https://github.com/VentionCo/robot-motion-simulation-apis)
